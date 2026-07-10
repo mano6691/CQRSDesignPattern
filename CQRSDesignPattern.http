@@ -1,0 +1,6 @@
+@CQRSDesignPattern_HostAddress = http://localhost:5264
+
+GET {{CQRSDesignPattern_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
